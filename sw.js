@@ -1,5 +1,5 @@
 // Garde l'application sur le téléphone. Aucune donnée personnelle ne passe par ici.
-const CACHE = 'cap-5a4e84514b91', FILES = ["./","boot.js","app.59d43629143d.js","manifest.webmanifest","icon-180.png","icon-192.png","icon-512.png","favicon.png"];
+const CACHE = 'cap-a463c55f673f', FILES = ["./","boot.js","app.d28516fb92f0.js","manifest.webmanifest","icon-180.png","icon-192.png","icon-512.png","favicon.png"];
 self.addEventListener('install', (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((k) => Promise.all(k.filter((x) => x.startsWith('cap-') && x !== CACHE).map((x) => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', (e) => {
