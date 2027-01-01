@@ -50,9 +50,9 @@ export function Kind({ k }: { k: NewsKind }) {
   if (k === 'report') return <T v="tag" soft>{t(KIND[k])}</T>;
   return <View style={{ alignSelf: 'flex-start', paddingHorizontal: 8, paddingVertical: 2, borderRadius: 4, backgroundColor: full ? th.royal : k === 'reliable' ? th.tint : 'transparent', borderWidth: 1, borderStyle: k === 'rumour' ? 'dashed' : 'solid', borderColor: full ? th.royal : edge || k === 'denied' ? th.soft : th.tint }}><T v="tag" c={full ? '#FFF' : th.ink} style={k === 'denied' ? { textDecorationLine: 'line-through' } : undefined}>{t(KIND[k])}</T></View>;
 }
-export function NewsLine({ n, big }: { n: NewsItem; big?: boolean }) {
-  const { when, lang } = useT(), tr = useTranslations((s) => s.map[`${lang}:${n.id}`]), denied = n.kind === 'denied';
-  return <Line onPress={() => go(`/news/${n.id}`)} style={{ alignItems: 'flex-start', paddingVertical: 14 }}><View style={{ flex: 1, gap: 7 }}><T v={big ? 'h2' : 'h3'} style={denied ? { textDecorationLine: 'line-through' } : undefined}>{tr?.title ?? n.title}</T><View style={{ flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: 8 }}><Kind k={n.kind} /><T v="tag" soft>{n.source}{n.related ? ` +${n.related.length}` : ''} · {when(n.publishedAt)}</T></View></View></Line>;
+export function NewsLine({ n, big, onBlue }: { n: NewsItem; big?: boolean; onBlue?: boolean }) {
+  const { when, lang, t } = useT(), tr = useTranslations((s) => s.map[`${lang}:${n.id}`]), denied = n.kind === 'denied';
+  return <Line onPress={() => go(`/news/${n.id}`)} style={{ alignItems: 'flex-start', paddingVertical: 14, ...(onBlue && { borderBottomWidth: 0 }) }}><View style={{ flex: 1, gap: 7 }}><T v={big ? 'h2' : 'h3'} c={onBlue ? '#FFF' : undefined} style={denied ? { textDecorationLine: 'line-through' } : undefined}>{tr?.title ?? n.title}</T><View style={{ flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: 8 }}>{onBlue ? <T v="tag" c="#FFF">{t('official')}</T> : <Kind k={n.kind} />}<T v="tag" soft c={onBlue ? '#DCE6FF' : undefined}>{n.source}{n.related ? ` +${n.related.length}` : ''} · {when(n.publishedAt)}</T></View></View></Line>;
 }
 export const useTranslations = create<{ map: Record<string, { title: string; summary?: string } | undefined>; load: (l: NewsItem[], lang: string) => Promise<void> }>((set, get) => ({
   map: {}, load: async (l, lang) => {

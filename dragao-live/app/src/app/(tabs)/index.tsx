@@ -25,7 +25,7 @@ export default function Home() {
     today: () => <Block key="today" title={t('on_this_day')}><Today /></Block>,
   };
   return <Screen title="Dragão Live" hero={<HomeHero />} refresh>
-    {flash && <View style={{ marginTop: 20, borderRadius: 6, backgroundColor: th.royal, paddingHorizontal: 16 }}><NewsLine n={flash} big /></View>}
+    {flash && <View style={{ marginTop: 20, borderRadius: 6, backgroundColor: th.royal, paddingHorizontal: 16 }}><NewsLine n={flash} big onBlue /></View>}
     {blocks.map((b) => V[b]())}<View style={{ marginTop: 40 }}><Button quiet icon="gear" onPress={() => go('/settings/home')}>{t('home_layout')}</Button></View></Screen>;
 }
 function Absences() {
