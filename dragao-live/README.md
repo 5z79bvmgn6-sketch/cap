@@ -44,4 +44,4 @@ cd app && npm run typecheck && npm run build:web
 - Chaque donnée porte sa source et sa date. Une donnée absente s'affiche comme absente.
 - Un transfert n'est « officiel » que si la source est officielle. Aucune probabilité n'est affichée.
 - Aucun écusson, photo ou son du club : dessins et sons sont originaux.
-- `data/supplement.json` ne remplace jamais un résultat venu d'une source automatique. Dès qu'un fournisseur est branché, il devient inutile.
+- `data/supplement.json` ne remplace jamais un résultat venu d'une source automatique. Il vieillit : brancher un fournisseur le rend inutile.

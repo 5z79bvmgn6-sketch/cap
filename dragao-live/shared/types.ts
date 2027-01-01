@@ -19,6 +19,8 @@ export interface Match {
   home: string;
   away: string;
   status: MatchStatus;
+  /** chaîne au Portugal, si une source l'a annoncée */
+  tv?: string;
   score?: [number, number];
   ht?: [number, number];
   minute?: number;
@@ -47,7 +49,7 @@ export interface MatchDetail {
 }
 
 export interface StandingRow { pos: number; team: string; p: number; w: number; d: number; l: number; gf: number; ga: number; pts: number }
-export interface PartialStanding { asOf: string; source: SourceRef; rows: { team: string; pts: number }[] }
+export interface PartialStanding { asOf: string; source: SourceRef; rows: StandingRow[] }
 
 export type Section =
   | 'first' | 'women' | 'b' | 'youth' | 'basket' | 'handball' | 'hockey' | 'other'

@@ -19,7 +19,7 @@ export default function Home() {
     last: () => d.last && <Block key="last" title={t('last_result')} more={t('results')} onMore={() => go('/matches')}><MatchLine m={d.last} comp />{d.last.scorers && <Note>{d.last.scorers.join(', ')}</Note>}</Block>,
     season: () => <Block key="season" title={t('season_skin')}><T soft style={{ marginBottom: 14 }}>{t('season_hint')}</T><View onLayout={(e) => setW(e.nativeEvent.layout.width)}>{w > 0 && <SeasonSkin w={w} />}</View></Block>,
     table: () => <Block key="table" title={t('table')} more={t('see_all')} onMore={() => go('/table')}><PartialTable /></Block>,
-    news: () => <Block key="news" title={t('news')} more={t('see_all')} onMore={() => go('/news')}>{news.length ? news.filter((n) => d.mode !== 'mercato' || !moves.includes(n)).slice(0, 4).map((n, i) => <NewsLine key={n.id} n={n} big={!i} />) : <Note>{t('news_none')}</Note>}</Block>,
+    news: () => <Block key="news" title={t('news')} more={t('see_all')} onMore={() => go('/news')}>{news.length ? news.filter((n) => n !== flash && (d.mode !== 'mercato' || !moves.includes(n))).slice(0, 4).map((n, i) => <NewsLine key={n.id} n={n} big={!i} />) : <Note>{t('news_none')}</Note>}</Block>,
     mercato: () => (moves.length > 0 && inMercato(d.now)) || d.mode === 'mercato' ? <Block key="mercato" title={t('mercato')} more={t('see_all')} onMore={() => go('/mercato')}>{moves.slice(0, 3).map((n) => <NewsLine key={n.id} n={n} />)}</Block> : null,
     absences: () => <Block key="absences" title={t('absences')}><Absences /></Block>,
     today: () => <Block key="today" title={t('on_this_day')}><Today /></Block>,

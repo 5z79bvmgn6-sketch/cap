@@ -14,11 +14,20 @@ Prix relevés en 2026 dans des articles, non vérifiés sur les sites des fourni
 | Boutique | Flux produits de la FC Porto Store | Accord nécessaire | Code prêt |
 | Assistant, traduction | API Claude | À l'usage | Code prêt, clé à créer |
 
-Le relevé manuel (`data/supplement.json`) couvre octobre à décembre 2026. Il vieillit : sans fournisseur, l'app affichera « résultat non reçu » pour les prochains matchs.
+Le relevé manuel (`data/supplement.json`) couvre les résultats, le classement et le calendrier au 1er janvier 2027. Il vieillit : sans fournisseur, l'app affichera « résultat non reçu » pour les prochains matchs.
+
+## Sites officiels : lus à la main, pas collectés
+
+Vérifié le 1er janvier 2027.
+
+- **fcporto.pt** : « Nenhuma parte deste site pode ser reproduzida sem autorização do FC Porto ». Pas de flux RSS.
+- **ligaportugal.pt** : les conditions interdisent copie, reproduction et travaux dérivés.
+
+Aucun programme ne lit donc ces sites. Le relevé reprend seulement des faits (dates, scores, points, chaîne) avec un lien. Pour une collecte automatique, il faut demander un accord écrit au club et à la Liga. Avec cet accord, la page du club suffirait pour le calendrier, le classement et les communiqués.
 
 ## Sans source pour l'instant
 
-- Chaînes de diffusion par pays.
+- Chaînes de diffusion hors Portugal ; au Portugal, seulement les matchs déjà annoncés.
 - Photos des joueurs, du stade et anciens maillots : licence d'agence ou accord du club.
 - Âge, nationalité, contrat, valeur marchande et statistiques des anciennes saisons : fournisseur payant. Transfermarkt n'a pas d'API publique.
 - Détail des équipes féminines, B, jeunes, basket, handball et hockey : seules les actualités sont triées par section.

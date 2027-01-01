@@ -51,7 +51,7 @@ test('heure de Lisbonne, été et hiver', () => {
   assert.equal(new Date(kickoff({ date: '2026-08-09', time: '18:00' })).toISOString(), '2026-08-09T17:00:00.000Z');
 });
 test('prochain match et mode d’accueil', () => {
-  assert.equal(nextMatch(snap.matches, NOW)!.away, 'benfica');
+  assert.equal(nextMatch(snap.matches, NOW)!.home, 'benfica');
   assert.equal(homeMode(snap.matches, [], NOW), 'mercato');
   assert.equal(homeMode(snap.matches, [], Date.parse('2027-01-05T10:00:00Z')), 'matchday');
   assert.equal(homeMode([M({ status: 'live' })], [], NOW), 'live');
@@ -142,4 +142,12 @@ test('chaque interrupteur de notification a un déclencheur', () => {
   assert.deepEqual(productAlerts(undefined, P('Casaco'), false), []);
   assert.equal(newsAlert(N({ title: 'Farioli garante foco total', topic: 'general' }))!.category, 'statement');
   assert.equal(newsAlert(N({ title: 'Ainda há bilhetes para domingo', section: 'tickets', kind: 'official' }))!.category, 'seats');
+});
+
+test('le classement relevé est cohérent : victoires = défaites, buts marqués = encaissés', () => {
+  const r = supplement.standing.rows, sum = (k: 'w' | 'l' | 'gf' | 'ga') => r.reduce((n, x) => n + x[k], 0);
+  assert.equal(r.length, 18); assert.equal(sum('w'), sum('l')); assert.equal(sum('gf'), sum('ga'));
+  assert.ok(r.every((x) => x.w * 3 + x.d === x.pts && x.w + x.d + x.l === x.p));
+  const us = record(snap.matches.filter((m) => m.competition === 'liga')), porto = r.find((x) => x.team === 'porto')!;
+  assert.deepEqual([us.p, us.w, us.gf, us.ga], [porto.p, porto.w, porto.gf, porto.ga]);
 });

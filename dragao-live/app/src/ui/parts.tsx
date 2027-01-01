@@ -14,8 +14,8 @@ import { go, Icon, Line, Note, Press, ScaleResult, Source, T, TeamMark } from '.
 import { useTheme } from './theme';
 
 export function MatchLine({ m, comp: showComp }: { m: Match; comp?: boolean }) {
-  const { season } = useData(), { t, day, comp, at } = useT(), th = useTheme(), home = m.home === 'porto', rival = home ? m.away : m.home, o = outcome(m);
-  return <Line onPress={() => go(`/match/${m.id}`)}><TeamMark id={rival} s={36} /><View style={{ flex: 1 }}><T v="h3" numberOfLines={1}>{team(rival).short}</T><T v="small" soft numberOfLines={1}>{day(m.date, m.season === season ? undefined : { day: 'numeric', month: 'short', year: 'numeric' })} · {m.sideTbc ? t('side_tbc') : m.venue && m.venue !== 'Estádio do Dragão' ? m.venue : t(home ? 'home_side' : 'away_side')}{showComp ? ` · ${comp(m.competition, m.round)}` : ''}</T></View>
+  const { season } = useData(), { t, day, comp, at } = useT(), th = useTheme(), home = m.home === 'porto', rival = home ? m.away : m.home, o = outcome(m), neutral = m.competition === 'supertaca' || (m.competition === 'tacaliga' && /^(½|final|semi)/i.test(m.round));
+  return <Line onPress={() => go(`/match/${m.id}`)}><TeamMark id={rival} s={36} /><View style={{ flex: 1 }}><T v="h3" numberOfLines={1}>{team(rival).short}</T><T v="small" soft numberOfLines={1}>{day(m.date, m.season === season ? undefined : { day: 'numeric', month: 'short', year: 'numeric' })} · {m.sideTbc ? t('side_tbc') : t(neutral ? 'neutral' : home ? 'home_side' : 'away_side')}{showComp ? ` · ${comp(m.competition, m.round)}` : ''}</T></View>
     {m.score && m.status !== 'scheduled' ? <T v="h1" style={{ fontSize: 30, lineHeight: 32 }}>{m.score[0]}–{m.score[1]}</T> : <T v="mid" soft>{m.status === 'unknown' ? '?' : at(m) ?? ''}</T>}
     {o ? <ScaleResult m={m} w={22} /> : <Icon n="next" s={18} c={th.soft} />}</Line>;
 }
@@ -32,7 +32,7 @@ export function SeasonSkin({ w }: { w: number }) {
 export function PartialTable() {
   const { partial, table, missing, standings } = useData(), { t, day } = useT(), th = useTheme();
   if (!standings && partial) { const max = partial.rows[0]!.pts;
-    return <View>{partial.rows.map((r, i) => <View key={r.team} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 44 }}><T v="h2" style={{ width: 18 }}>{i + 1}</T><View style={{ flex: 1, height: 36, justifyContent: 'center' }}><View style={{ position: 'absolute', left: 0, top: 0, bottom: 0, width: `${(r.pts / max) * 100}%`, backgroundColor: r.team === 'porto' ? th.royal : th.surface, borderRadius: 4 }} /><T v="h3" c={r.team === 'porto' ? '#FFF' : th.ink} style={{ paddingLeft: 12 }}>{team(r.team).short}</T></View><T v="h2" style={{ width: 36, textAlign: 'right' }}>{r.pts}</T></View>)}
+    return <View>{partial.rows.slice(0, 5).map((r, i) => <View key={r.team} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 44 }}><T v="h2" style={{ width: 18 }}>{i + 1}</T><View style={{ flex: 1, height: 36, justifyContent: 'center' }}><View style={{ position: 'absolute', left: 0, top: 0, bottom: 0, width: `${(r.pts / max) * 100}%`, backgroundColor: r.team === 'porto' ? th.royal : th.surface, borderRadius: 4 }} /><T v="h3" c={r.team === 'porto' ? '#FFF' : th.ink} style={{ paddingLeft: 12 }}>{team(r.team).short}</T></View><T v="h2" style={{ width: 36, textAlign: 'right' }}>{r.pts}</T></View>)}
       <Note>{t('table_partial')} {partial.source.name}, {day(partial.asOf, { day: 'numeric', month: 'long' })}.</Note></View>; }
   const k = Math.max(0, table.findIndex((r) => r.team === 'porto')); return <Table rows={table.slice(Math.max(0, Math.min(k - 2, table.length - 5)), Math.max(5, k + 3))} missing={missing} />;
 }

@@ -30,14 +30,14 @@ export default function MatchCenter() {
     <MatchBoard m={m} />{m.ht && m.status === 'finished' && <T v="small" c="#C9D2E3" style={{ textAlign: 'center' }}>{t('half_time')} {m.ht[0]}–{m.ht[1]}</T>}</View></Night>}>
     <View style={{ paddingTop: 12 }}><Source s={m.source} /></View>
     <Chips>{(['before', 'during', 'after'] as const).map((k) => <Chip key={k} on={cur === k} onPress={() => setTab(k)}>{t(k)}</Chip>)}</Chips>
-    {cur === 'before' && <Before m={m} det={det} info={[[t('kickoff'), `${day(m.date, { weekday: 'long', day: 'numeric', month: 'long' })}${m.time ? `, ${at(m)}` : ` · ${t('time_tbc').toLowerCase()}`}`, m.tentative ? t('tentative') : m.time ? `${m.time} ${t('local_time')}` : undefined], [t('venue'), m.sideTbc ? t('side_tbc') : m.venue ?? t('unavailable'), undefined], [t('broadcast'), t('unavailable'), t('broadcast_none')]]} />}
+    {cur === 'before' && <Before m={m} det={det} info={[[t('kickoff'), `${day(m.date, { weekday: 'long', day: 'numeric', month: 'long' })}${m.time ? `, ${at(m)}` : ` · ${t('time_tbc').toLowerCase()}`}`, m.tentative ? t('tentative') : m.time ? `${m.time} ${t('local_time')}` : undefined], [t('venue'), m.sideTbc ? t('side_tbc') : m.venue ?? t('unavailable'), undefined], m.tv ? [t('broadcast'), m.tv, 'Portugal'] : [t('broadcast'), t('unavailable'), t('broadcast_none')]]} />}
     {cur === 'during' && <During m={m} det={det} />}{cur === 'after' && <After m={m} det={det} />}</Screen>;
 }
 function Before({ m, det, info }: { m: Match; det?: MatchDetail; info: [string, string, string | undefined][] }) {
   const d = useData(), { t } = useT(), th = useTheme(), rival = m.home === 'porto' ? m.away : m.home, h = headToHead(d.all, rival).filter((x) => x.id !== m.id), r = record(h), liga = d.matches.filter((x) => x.competition === 'liga');
   const P = d.partial?.rows, a = P?.find((x) => x.team === 'porto'), b = P?.find((x) => x.team === rival);
   const stake = m.competition === 'tacaliga' ? t('cup_stake') : a && b ? t('lead', { a: 'FC Porto', b: team(rival).short, n: a.pts - b.pts }) : undefined;
-  const fair = d.missing ? liga.filter((x) => +x.round <= d.through) : liga, ours = record(fair), theirs = record(fair, rival);
+  const row = (id: string) => (d.standings?.rows ?? P)?.find((x) => x.team === id), fair = d.missing ? liga.filter((x) => +x.round <= d.through) : liga, ours = row('porto') ?? record(fair), theirs = row(rival) ?? record(fair, rival);
   return <>
     {info.map(([k, v, s]) => <Line key={k}><T soft style={{ width: 104 }}>{k}</T><View style={{ flex: 1 }}><T v="mid">{v}</T>{s && <T v="small" soft>{s}</T>}</View></Line>)}
     {stake && <Block title={t('stakes')}><T v="h3">{stake}</T></Block>}
@@ -45,7 +45,7 @@ function Before({ m, det, info }: { m: Match; det?: MatchDetail; info: [string, 
     <Block title={t('absences')}>{det?.absences.length ? det.absences.map((x) => <Line key={x.player}><T v="h3" style={{ flex: 1 }}>{x.player}</T><T v="small" soft>{team(x.team).short} · {x.detail}</T></Line>) : <T soft>{t('absences_none')}</T>}</Block>
     {h.length > 0 && <Block title={t('h2h')}><T soft>{t('h2h_since')}</T><View style={{ flexDirection: 'row', marginTop: 14, height: 76, gap: 3 }}>{([[r.w, th.royal, '#FFF', 'FC Porto'], [r.d, th.silver, '#061231', t('draw')], [r.l, team(rival).c1, team(rival).c1 === '#FFFFFF' || team(rival).c1.startsWith('#F') ? '#061231' : '#FFF', team(rival).short]] as const).map(([n, bg, fg, k]) => n > 0 && <View key={k} style={{ flex: n, backgroundColor: bg, borderRadius: 4, paddingHorizontal: 10, justifyContent: 'center', minWidth: 74 }}><T v="h1" c={fg} style={{ fontSize: 34, lineHeight: 34 }}>{n}</T><T v="tag" c={fg} numberOfLines={1}>{k}</T></View>)}</View>{h.slice(0, 5).map((x) => <MatchLine key={x.id} m={x} />)}</Block>}
     <Block title={t('form')}><Line><T v="h3" style={{ flex: 1 }}>FC Porto</T><FormLine l={form(d.ours)} /></Line></Block>
-    {theirs.p > 2 && <Block title={t('strengths')}>{([['scored', 'gf'], ['conceded', 'ga']] as const).map(([k, f]) => <Duel key={k} k={k} a={ours[f] / ours.p} b={theirs[f] / theirs.p} an="FC Porto" bn={team(rival).short} suffix={t('per_game')} />)}{d.missing > 0 && <Note>{t('same_rounds', { n: d.through })}</Note>}</Block>}</>;
+    {theirs.p > 2 && <Block title={t('strengths')}>{([['scored', 'gf'], ['conceded', 'ga']] as const).map(([k, f]) => <Duel key={k} k={k} a={ours[f] / ours.p} b={theirs[f] / theirs.p} an="FC Porto" bn={team(rival).short} suffix={t('per_game')} />)}{d.missing > 0 && !row(rival) && <Note>{t('same_rounds', { n: d.through })}</Note>}</Block>}</>;
 }
 function Duel({ k, a, b, an, bn, suffix, away }: { away?: boolean; k: Key; a: number; b: number; an?: string; bn?: string; suffix?: string }) {
   const { t } = useT(), th = useTheme(), s = a + b || 1, f = (x: number) => (Number.isInteger(x) ? String(x) : x.toFixed(x < 10 ? 2 : 0));

@@ -1,39 +1,97 @@
 {
-  "collectedAt": "2027-01-01T04:30:00Z",
-  "note": "Relevé manuel. openfootball s'arrête au 20 septembre 2026 ; chaque score ci-dessous porte sa source et la série recoupe les totaux publiés (37 points après la 13e journée, 40 après la 14e, 43 à Noël, 38 buts en 15 matchs).",
-  "results": [
-    { "home": "maritimo", "away": "porto", "date": "2026-10-10", "score": [1, 2], "source": { "name": "fcporto.pt", "url": "https://www.fcporto.pt/pt/futebol/fcporto/resultados" } },
-    { "home": "gilvicente", "away": "porto", "date": "2026-10-24", "score": [0, 1], "source": { "name": "diadejogo.pt", "url": "https://diadejogo.pt/liga/calendario" } },
-    { "home": "porto", "away": "estoril", "date": "2026-10-31", "score": [4, 0], "source": { "name": "diadejogo.pt", "url": "https://diadejogo.pt/liga/calendario" } },
-    { "home": "guimaraes", "away": "porto", "date": "2026-11-08", "score": [1, 2], "source": { "name": "fcporto.pt", "url": "https://www.fcporto.pt/pt/futebol/fcporto/resultados" } },
-    { "home": "porto", "away": "sporting", "date": "2026-11-29", "score": [2, 0], "source": { "name": "fcporto.pt", "url": "https://www.fcporto.pt/pt/futebol/fcporto/classificacao" } },
-    { "home": "santaclara", "away": "porto", "date": "2026-12-05", "score": [2, 2], "scorers": ["Gabri Veiga 47'", "Borja Sainz 78'"], "source": { "name": "zerozero", "url": "https://www.zerozero.pt/jogo/2026-12-05-santa-clara-fc-porto/12278261" } },
-    { "home": "porto", "away": "estrela", "date": "2026-12-13", "score": [3, 2], "scorers": ["Froholdt 39', 48'", "Samu 85'"], "source": { "name": "VSports", "url": "https://vsports.pt/vsports/jogo/i-liga/fc-porto-estrela-amadora/30473/destaques" } },
-    { "home": "famalicao", "away": "porto", "date": "2026-12-20", "score": [3, 4], "source": { "name": "beIN Sports", "url": "https://www.beinsports.com/en-us/soccer/primeira-liga/articles/porto-will-celebrate-christmas-at-the-top-of-liga-portugal-2026-12-22" } },
-    { "home": "porto", "away": "nacional", "date": "2026-12-28", "score": [3, 1], "scorers": ["Samu", "Borja Sainz", "Bednarek"], "source": { "name": "zerozero", "url": "https://www.zerozero.pt/noticias/francesco-farioli-queremos-lutar-por-tudo-aquilo-que-pretendemos-alcancar/1296414" } }
-  ],
-  "fixtures": [
-    { "competition": "tacaliga", "round": "½", "date": "2027-01-05", "time": "20:15", "home": "porto", "away": "benfica", "venue": "Leiria", "tentative": true, "source": { "name": "FotMob", "url": "https://www.fotmob.com/teams/9773/fixtures/fc-porto" } },
-    { "competition": "ucl", "round": "", "date": "2027-01-19", "home": "porto", "away": "slavia", "tentative": true, "venueUnknown": true, "source": { "name": "ESPN", "url": "https://www.espn.com/soccer/team/fixtures/_/id/437/fc-porto" } },
-    { "competition": "ucl", "round": "", "date": "2027-01-27", "home": "porto", "away": "lask", "tentative": true, "venueUnknown": true, "source": { "name": "ESPN", "url": "https://www.espn.com/soccer/team/fixtures/_/id/437/fc-porto" } }
-  ],
-  "standing": {
-    "asOf": "2026-12-30",
-    "source": { "name": "Maisfutebol", "url": "https://maisfutebol.iol.pt/resultadoseclassificacoes/128/jornada/16/portugal/primeira-liga" },
-    "rows": [ { "team": "porto", "pts": 46 }, { "team": "benfica", "pts": 43 }, { "team": "sporting", "pts": 33 }, { "team": "santaclara", "pts": 29 }, { "team": "braga", "pts": 27 } ]
+ "collectedAt": "2027-01-01T05:20:00Z",
+ "note": "Relevé manuel, recopié à la main : aucun programme ne lit fcporto.pt, dont les conditions interdisent la reproduction sans accord. Seuls des faits (dates, scores, points) sont repris, avec leur source. Les horaires « 16:00 » par défaut du site, à partir de la 20e journée, ne sont pas repris.",
+ "results": [
+  { "home": "maritimo", "away": "porto", "date": "2026-10-10", "score": [ 1, 2 ], "source": { "name": "fcporto.pt", "url": "https://www.fcporto.pt/pt/futebol/fcporto/resultados" }, "time": "18:00", "venue": "Estádio do Marítimo"
   },
-  "squadSource": { "name": "superportistas.pt", "url": "https://superportistas.pt/modalidades/futebol/equipa-principal/plantel/" },
-  "squad": {
-    "GK": [[99, "Diogo Costa"], [14, "Cláudio Ramos"], [24, "João Costa"]],
-    "DF": [[4, "Jakub Kiwior"], [5, "Jan Bednarek"], [6, "Chris Smalling"], [12, "Zaidu"], [18, "Nehuén Pérez"], [20, "Alberto Costa"], [21, "Dominik Prpić"], [33, "Souza"], [52, "Martim Fernandes"], [74, "Francisco Moura"]],
-    "MF": [[8, "Victor Froholdt"], [10, "Gabri Veiga"], [13, "Pablo Rosario"], [15, "Vasco Sousa"], [16, "Hwang Inbeom"], [22, "Alan Varela"], [42, "Seko Fofana"]],
-    "FW": [[7, "William Gomes"], [9, "Samu"], [11, "Pepê"], [17, "Borja Sainz"], [19, "André Silva"], [29, "Santiago Giménez"], [37, "Gabriel Mec"], [57, "Duarte Cunha"], [77, "Oskar Pietuszewski"]]
+  { "home": "gilvicente", "away": "porto", "date": "2026-10-24", "score": [ 0, 1 ], "source": { "name": "diadejogo.pt", "url": "https://diadejogo.pt/liga/calendario" }, "time": "20:30", "venue": "Estádio Cidade de Barcelos"
   },
-  "news": [
-    { "title": "FC Porto: CD da FPF confirma instauração de processo disciplinar a Farioli", "url": "https://www.abola.pt/noticias/fc-porto-cd-da-fpf-confirma-instauracao-de-processo-disciplinar-a-farioli-2026122816035745919", "source": "A Bola", "tier": 2, "publishedAt": "2026-12-28T16:03:00Z", "section": "first", "kind": "reliable", "topic": "coach", "lang": "pt" },
-    { "title": "FC Porto: domínio na Liga vale entrada a Farioli em galeria de notáveis", "url": "https://www.abola.pt/noticias/fc-porto-dominio-na-liga-vale-entrada-a-farioli-em-galeria-de-notaveis-2026122316171004567", "source": "A Bola", "tier": 2, "publishedAt": "2026-12-23T16:17:00Z", "section": "first", "kind": "report", "topic": "general", "lang": "pt" },
-    { "title": "Saiba o plano da SAD do FC Porto para o mercado de inverno", "url": "https://www.abola.pt/noticias/saiba-o-plano-da-sad-do-fc-porto-para-o-mercado-de-inverno-2026122216210121488", "source": "A Bola", "tier": 2, "publishedAt": "2026-12-22T16:21:00Z", "section": "first", "kind": "reliable", "topic": "transfer", "lang": "pt" },
-    { "title": "Porto Will Celebrate Christmas as Unbeaten Liga Portugal Leaders", "url": "https://www.beinsports.com/en-us/soccer/primeira-liga/articles/porto-will-celebrate-christmas-at-the-top-of-liga-portugal-2026-12-22", "source": "beIN Sports", "tier": 2, "publishedAt": "2026-12-22T12:00:00Z", "section": "first", "kind": "report", "topic": "match", "lang": "en" },
-    { "title": "Farioli quer manter maioria do plantel do FC Porto no mercado de janeiro", "url": "https://www.diarioviseu.pt/2026/12/20/farioli-quer-manter-maioria-do-plantel-do-fc-porto-no-mercado-de-janeiro/", "source": "Diário de Viseu", "tier": 2, "publishedAt": "2026-12-20T12:00:00Z", "section": "first", "kind": "report", "topic": "transfer", "lang": "pt" }
+  { "home": "porto", "away": "estoril", "date": "2026-10-31", "score": [ 4, 0 ], "source": { "name": "diadejogo.pt", "url": "https://diadejogo.pt/liga/calendario" }, "time": "20:30"
+  },
+  { "home": "guimaraes", "away": "porto", "date": "2026-11-08", "score": [ 1, 2 ], "source": { "name": "fcporto.pt", "url": "https://www.fcporto.pt/pt/futebol/fcporto/resultados" }, "time": "18:00", "venue": "Estádio D. Afonso Henriques"
+  },
+  { "home": "porto", "away": "sporting", "date": "2026-11-29", "score": [ 2, 0 ], "source": { "name": "fcporto.pt", "url": "https://www.fcporto.pt/pt/futebol/fcporto/classificacao" }, "time": "20:30"
+  },
+  { "home": "santaclara", "away": "porto", "date": "2026-12-05", "score": [ 2, 2 ], "scorers": [ "Gabri Veiga 47'", "Borja Sainz 78'" ], "source": { "name": "zerozero", "url": "https://www.zerozero.pt/jogo/2026-12-05-santa-clara-fc-porto/12278261" }, "time": "18:00", "venue": "Estádio São Miguel"
+  },
+  { "home": "porto", "away": "estrela", "date": "2026-12-13", "score": [ 3, 2 ], "scorers": [ "Froholdt 39', 48'", "Samu 85'" ], "source": { "name": "VSports", "url": "https://vsports.pt/vsports/jogo/i-liga/fc-porto-estrela-amadora/30473/destaques" }, "time": "20:30"
+  },
+  { "home": "famalicao", "away": "porto", "date": "2026-12-21", "score": [ 3, 4 ], "source": { "name": "fcporto.pt", "url": "https://www.fcporto.pt/pt/futebol/fcporto/classificacao" }, "time": "20:45", "venue": "Estádio Municipal de Famalicão"
+  },
+  { "home": "porto", "away": "nacional", "date": "2026-12-28", "score": [ 3, 1 ], "scorers": [ "Samu", "Borja Sainz", "Bednarek" ], "source": { "name": "zerozero", "url": "https://www.zerozero.pt/noticias/francesco-farioli-queremos-lutar-por-tudo-aquilo-que-pretendemos-alcancar/1296414" }, "time": "20:45"
+  }
+ ],
+ "fixtures": [
+  { "competition": "supertaca", "round": "", "date": "2026-08-01", "home": "porto", "away": "torreense", "venue": "Estádio Cidade de Coimbra", "source": { "name": "fcporto.pt", "url": "https://www.fcporto.pt/pt/futebol/fcporto/classificacao" }, "time": "20:15", "score": [ 1, 0 ], "status": "finished"
+  },
+  { "competition": "ucl", "round": "", "date": "2026-09-08", "home": "porto", "away": "mancity", "venue": "Estádio do Dragão", "source": { "name": "fcporto.pt", "url": "https://www.fcporto.pt/pt/futebol/fcporto/classificacao" }, "time": "20:00", "score": [ 0, 2 ], "status": "finished"
+  },
+  { "competition": "ucl", "round": "", "date": "2026-10-14", "home": "betis", "away": "porto", "venue": "Estadio La Cartuja", "source": { "name": "fcporto.pt", "url": "https://www.fcporto.pt/pt/futebol/fcporto/classificacao" }, "time": "20:00", "score": [ 3, 2 ], "status": "finished"
+  },
+  { "competition": "ucl", "round": "", "date": "2026-10-20", "home": "porto", "away": "psv", "venue": "Estádio do Dragão", "source": { "name": "fcporto.pt", "url": "https://www.fcporto.pt/pt/futebol/fcporto/classificacao" }, "time": "20:00", "score": [ 0, 1 ], "status": "finished"
+  },
+  { "competition": "tacaliga", "round": "1/4", "date": "2026-10-28", "home": "porto", "away": "viseu", "venue": "Estádio do Dragão", "source": { "name": "fcporto.pt", "url": "https://www.fcporto.pt/pt/futebol/fcporto/classificacao" }, "time": "20:30", "score": [ 1, 0 ], "status": "finished"
+  },
+  { "competition": "ucl", "round": "", "date": "2026-11-04", "home": "porto", "away": "napoli", "venue": "Estádio do Dragão", "source": { "name": "fcporto.pt", "url": "https://www.fcporto.pt/pt/futebol/fcporto/classificacao" }, "time": "20:00", "score": [ 4, 1 ], "status": "finished"
+  },
+  { "competition": "taca", "round": "1/16", "date": "2026-11-20", "home": "porto", "away": "paredes", "venue": "Estádio do Dragão", "source": { "name": "fcporto.pt", "url": "https://www.fcporto.pt/pt/futebol/fcporto/classificacao" }, "time": "20:45", "score": [ 1, 1 ], "status": "finished"
+  },
+  { "competition": "ucl", "round": "", "date": "2026-11-24", "home": "feyenoord", "away": "porto", "venue": "De Kuip", "source": { "name": "fcporto.pt", "url": "https://www.fcporto.pt/pt/futebol/fcporto/classificacao" }, "time": "20:00", "score": [ 0, 1 ], "status": "finished"
+  },
+  { "competition": "ucl", "round": "", "date": "2026-12-09", "home": "liverpool", "away": "porto", "venue": "Anfield", "source": { "name": "fcporto.pt", "url": "https://www.fcporto.pt/pt/futebol/fcporto/classificacao" }, "time": "20:00", "score": [ 1, 2 ], "status": "finished"
+  },
+  { "competition": "taca", "round": "1/8", "date": "2026-12-17", "home": "uleiria", "away": "porto", "venue": "Estádio Dr. Magalhães Pessoa", "source": { "name": "fcporto.pt", "url": "https://www.fcporto.pt/pt/futebol/fcporto/classificacao" }, "time": "19:00", "score": [ 0, 2 ], "status": "finished"
+  },
+  { "competition": "tacaliga", "round": "½", "date": "2027-01-05", "home": "benfica", "away": "porto", "venue": "Estádio Dr. Magalhães Pessoa, Leiria", "source": { "name": "fcporto.pt", "url": "https://www.fcporto.pt/pt/futebol/fcporto/classificacao" }, "tv": "Sport TV", "time": "20:15"
+  },
+  { "competition": "liga", "round": "", "date": "2027-01-10", "home": "braga", "away": "porto", "venue": "Estádio Municipal de Braga", "source": { "name": "fcporto.pt", "url": "https://www.fcporto.pt/pt/futebol/fcporto/classificacao" }, "tv": "Sport TV", "time": "20:30"
+  },
+  { "competition": "liga", "round": "", "date": "2027-01-15", "home": "alverca", "away": "porto", "venue": "Estádio do FC Alverca", "source": { "name": "fcporto.pt", "url": "https://www.fcporto.pt/pt/futebol/fcporto/classificacao" }, "time": "20:15"
+  },
+  { "competition": "ucl", "round": "", "date": "2027-01-19", "home": "porto", "away": "slavia", "venue": "Estádio do Dragão", "source": { "name": "fcporto.pt", "url": "https://www.fcporto.pt/pt/futebol/fcporto/classificacao" }, "tv": "Sport TV 5", "time": "20:00"
+  },
+  { "competition": "liga", "round": "", "date": "2027-01-23", "home": "porto", "away": "rioave", "venue": "Estádio do Dragão", "source": { "name": "fcporto.pt", "url": "https://www.fcporto.pt/pt/futebol/fcporto/classificacao" }, "time": "20:30"
+  },
+  { "competition": "ucl", "round": "", "date": "2027-01-27", "home": "lask", "away": "porto", "venue": "Oberösterreich Arena", "source": { "name": "fcporto.pt", "url": "https://www.fcporto.pt/pt/futebol/fcporto/classificacao" }, "time": "20:00"
+  },
+  { "competition": "taca", "round": "1/4", "date": "2027-02-02", "home": "porto", "away": "mafra", "venue": "Estádio do Dragão", "source": { "name": "fcporto.pt", "url": "https://www.fcporto.pt/pt/futebol/fcporto/classificacao" }
+  }
+ ],
+ "standing": {
+  "asOf": "2027-01-01",
+  "source": { "name": "fcporto.pt", "url": "https://www.fcporto.pt/pt/futebol/fcporto/classificacao"
+  },
+  "rows": [ { "pos": 1, "team": "porto", "p": 16, "w": 15, "d": 1, "l": 0, "gf": 41, "ga": 13, "pts": 46 }, { "pos": 2, "team": "benfica", "p": 16, "w": 14, "d": 1, "l": 1, "gf": 49, "ga": 15, "pts": 43 }, { "pos": 3, "team": "sporting", "p": 16, "w": 10, "d": 3, "l": 3, "gf": 35, "ga": 19, "pts": 33 }, { "pos": 4, "team": "santaclara", "p": 16, "w": 8, "d": 5, "l": 3, "gf": 25, "ga": 13, "pts": 29 }, { "pos": 5, "team": "braga", "p": 16, "w": 8, "d": 3, "l": 5, "gf": 24, "ga": 19, "pts": 27 }, { "pos": 6, "team": "gilvicente", "p": 16, "w": 7, "d": 4, "l": 5, "gf": 16, "ga": 15, "pts": 25 }, { "pos": 7, "team": "arouca", "p": 16, "w": 6, "d": 6, "l": 4, "gf": 18, "ga": 14, "pts": 24 }, { "pos": 8, "team": "viseu", "p": 15, "w": 6, "d": 3, "l": 6, "gf": 20, "ga": 22, "pts": 21 }, { "pos": 9, "team": "alverca", "p": 16, "w": 5, "d": 4, "l": 7, "gf": 22, "ga": 22, "pts": 19 }, { "pos": 10, "team": "famalicao", "p": 16, "w": 4, "d": 6, "l": 6, "gf": 25, "ga": 27, "pts": 18 }, { "pos": 11, "team": "nacional", "p": 16, "w": 5, "d": 2, "l": 9, "gf": 16, "ga": 28, "pts": 17 }, { "pos": 12, "team": "moreirense", "p": 15, "w": 4, "d": 4, "l": 7, "gf": 18, "ga": 27, "pts": 16 }, { "pos": 13, "team": "guimaraes", "p": 15, "w": 3, "d": 6, "l": 6, "gf": 15, "ga": 15, "pts": 15 }, { "pos": 14, "team": "estrela", "p": 16, "w": 3, "d": 6, "l": 7, "gf": 22, "ga": 31, "pts": 15 }, { "pos": 15, "team": "casapia", "p": 16, "w": 2, "d": 6, "l": 8, "gf": 12, "ga": 27, "pts": 12 }, { "pos": 16, "team": "rioave", "p": 15, "w": 3, "d": 3, "l": 9, "gf": 15, "ga": 32, "pts": 12 }, { "pos": 17, "team": "maritimo", "p": 15, "w": 2, "d": 3, "l": 10, "gf": 14, "ga": 31, "pts": 9 }, { "pos": 18, "team": "estoril", "p": 15, "w": 1, "d": 4, "l": 10, "gf": 10, "ga": 27, "pts": 7 }
   ]
+ },
+ "squadSource": {
+  "name": "superportistas.pt",
+  "url": "https://superportistas.pt/modalidades/futebol/equipa-principal/plantel/"
+ },
+ "squad": {
+  "GK": [ [ 99, "Diogo Costa" ], [ 14, "Cláudio Ramos" ], [ 24, "João Costa" ]
+  ],
+  "DF": [ [ 4, "Jakub Kiwior" ], [ 5, "Jan Bednarek" ], [ 6, "Chris Smalling" ], [ 12, "Zaidu" ], [ 18, "Nehuén Pérez" ], [ 20, "Alberto Costa" ], [ 21, "Dominik Prpić" ], [ 33, "Souza" ], [ 52, "Martim Fernandes" ], [ 74, "Francisco Moura" ]
+  ],
+  "MF": [ [ 8, "Victor Froholdt" ], [ 10, "Gabri Veiga" ], [ 13, "Pablo Rosario" ], [ 15, "Vasco Sousa" ], [ 16, "Hwang Inbeom" ], [ 22, "Alan Varela" ], [ 42, "Seko Fofana" ]
+  ],
+  "FW": [ [ 7, "William Gomes" ], [ 9, "Samu" ], [ 11, "Pepê" ], [ 17, "Borja Sainz" ], [ 19, "André Silva" ], [ 29, "Santiago Giménez" ], [ 37, "Gabriel Mec" ], [ 57, "Duarte Cunha" ], [ 77, "Oskar Pietuszewski" ]
+  ]
+ },
+ "news": [
+  { "title": "Estágio em Tróia até segunda-feira, antes do clássico", "url": "https://www.fcporto.pt/pt/noticias/20261231-pt-fc-porto-vai-estagiar-em-troia", "source": "fcporto.pt", "tier": 1, "publishedAt": "2026-12-31T15:00:00Z", "section": "first", "kind": "official", "topic": "general", "lang": "pt"
+  },
+  { "title": "Meia-final em Leiria: como entrar com o bilhete digital", "url": "https://www.fcporto.pt/pt/noticias/20261230-pt-informacoes-sobre-os-bilhetes-para-a-meia-final-da-taca-da-liga", "source": "fcporto.pt", "tier": 1, "publishedAt": "2026-12-30T15:00:00Z", "section": "tickets", "kind": "official", "topic": "general", "lang": "pt"
+  },
+  { "title": "FC Porto: CD da FPF confirma instauração de processo disciplinar a Farioli", "url": "https://www.abola.pt/noticias/fc-porto-cd-da-fpf-confirma-instauracao-de-processo-disciplinar-a-farioli-2026122816035745919", "source": "A Bola", "tier": 2, "publishedAt": "2026-12-28T16:03:00Z", "section": "first", "kind": "reliable", "topic": "coach", "lang": "pt"
+  },
+  { "title": "FC Porto: domínio na Liga vale entrada a Farioli em galeria de notáveis", "url": "https://www.abola.pt/noticias/fc-porto-dominio-na-liga-vale-entrada-a-farioli-em-galeria-de-notaveis-2026122316171004567", "source": "A Bola", "tier": 2, "publishedAt": "2026-12-23T16:17:00Z", "section": "first", "kind": "report", "topic": "general", "lang": "pt"
+  },
+  { "title": "Saiba o plano da SAD do FC Porto para o mercado de inverno", "url": "https://www.abola.pt/noticias/saiba-o-plano-da-sad-do-fc-porto-para-o-mercado-de-inverno-2026122216210121488", "source": "A Bola", "tier": 2, "publishedAt": "2026-12-22T16:21:00Z", "section": "first", "kind": "reliable", "topic": "transfer", "lang": "pt"
+  },
+  { "title": "Porto Will Celebrate Christmas as Unbeaten Liga Portugal Leaders", "url": "https://www.beinsports.com/en-us/soccer/primeira-liga/articles/porto-will-celebrate-christmas-at-the-top-of-liga-portugal-2026-12-22", "source": "beIN Sports", "tier": 2, "publishedAt": "2026-12-22T12:00:00Z", "section": "first", "kind": "report", "topic": "match", "lang": "en"
+  },
+  { "title": "Farioli quer manter maioria do plantel do FC Porto no mercado de janeiro", "url": "https://www.diarioviseu.pt/2026/12/20/farioli-quer-manter-maioria-do-plantel-do-fc-porto-no-mercado-de-janeiro/", "source": "Diário de Viseu", "tier": 2, "publishedAt": "2026-12-20T12:00:00Z", "section": "first", "kind": "report", "topic": "transfer", "lang": "pt"
+  }
+ ]
 }

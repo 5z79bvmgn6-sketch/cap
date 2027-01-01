@@ -26,6 +26,16 @@ export const TEAMS: Team[] = [
   t('tondela', 'CD Tondela', 'Tondela', 'TON', '#F0CB22', '#13743F', 'Tondela'),
   t('avs', 'AVS', 'AVS', 'AVS', '#C7202E', '#FFFFFF', 'AVS Futebol SAD'),
   t('slavia', 'Slavia Praha', 'Slavia', 'SLA', '#D1202E', '#FFFFFF', 'Slavia Prague'),
+  t('torreense', 'SCU Torreense', 'Torreense', 'TOR', '#1F4FA3', '#C9202F', 'Torreense'),
+  t('mafra', 'CD Mafra', 'Mafra', 'MAF', '#1A7A45', '#F2CF2A', 'Mafra'),
+  t('paredes', 'USC Paredes', 'Paredes', 'PAR', '#C9202F', '#FFFFFF', 'Paredes'),
+  t('uleiria', 'União de Leiria', 'U. Leiria', 'ULE', '#FFFFFF', '#C9202F', 'UD Leiria', 'U. Leiria'),
+  t('mancity', 'Manchester City', 'Man. City', 'MCI', '#6CABDD', '#FFFFFF', 'Manchester City FC', 'Man City'),
+  t('betis', 'Real Betis', 'Betis', 'BET', '#0B954F', '#FFFFFF', 'Real Betis Balompié', 'Betis'),
+  t('psv', 'PSV', 'PSV', 'PSV', '#E31B23', '#FFFFFF', 'PSV Eindhoven'),
+  t('napoli', 'SSC Napoli', 'Napoli', 'NAP', '#12A0D7', '#FFFFFF', 'Napoli'),
+  t('feyenoord', 'Feyenoord', 'Feyenoord', 'FEY', '#E2001A', '#15181C', 'Feyenoord Rotterdam'),
+  t('liverpool', 'Liverpool', 'Liverpool', 'LIV', '#C8102E', '#FFFFFF', 'Liverpool FC'),
   t('lask', 'LASK', 'LASK', 'LAS', '#15181C', '#FFFFFF', 'LASK Linz'),
 ];
 
