@@ -1,0 +1,39 @@
+{
+  "collectedAt": "2027-01-01T04:30:00Z",
+  "note": "Relevé manuel. openfootball s'arrête au 20 septembre 2026 ; chaque score ci-dessous porte sa source et la série recoupe les totaux publiés (37 points après la 13e journée, 40 après la 14e, 43 à Noël, 38 buts en 15 matchs).",
+  "results": [
+    { "home": "maritimo", "away": "porto", "date": "2026-10-10", "score": [1, 2], "source": { "name": "fcporto.pt", "url": "https://www.fcporto.pt/pt/futebol/fcporto/resultados" } },
+    { "home": "gilvicente", "away": "porto", "date": "2026-10-24", "score": [0, 1], "source": { "name": "diadejogo.pt", "url": "https://diadejogo.pt/liga/calendario" } },
+    { "home": "porto", "away": "estoril", "date": "2026-10-31", "score": [4, 0], "source": { "name": "diadejogo.pt", "url": "https://diadejogo.pt/liga/calendario" } },
+    { "home": "guimaraes", "away": "porto", "date": "2026-11-08", "score": [1, 2], "source": { "name": "fcporto.pt", "url": "https://www.fcporto.pt/pt/futebol/fcporto/resultados" } },
+    { "home": "porto", "away": "sporting", "date": "2026-11-29", "score": [2, 0], "source": { "name": "fcporto.pt", "url": "https://www.fcporto.pt/pt/futebol/fcporto/classificacao" } },
+    { "home": "santaclara", "away": "porto", "date": "2026-12-05", "score": [2, 2], "scorers": ["Gabri Veiga 47'", "Borja Sainz 78'"], "source": { "name": "zerozero", "url": "https://www.zerozero.pt/jogo/2026-12-05-santa-clara-fc-porto/12278261" } },
+    { "home": "porto", "away": "estrela", "date": "2026-12-13", "score": [3, 2], "scorers": ["Froholdt 39', 48'", "Samu 85'"], "source": { "name": "VSports", "url": "https://vsports.pt/vsports/jogo/i-liga/fc-porto-estrela-amadora/30473/destaques" } },
+    { "home": "famalicao", "away": "porto", "date": "2026-12-20", "score": [3, 4], "source": { "name": "beIN Sports", "url": "https://www.beinsports.com/en-us/soccer/primeira-liga/articles/porto-will-celebrate-christmas-at-the-top-of-liga-portugal-2026-12-22" } },
+    { "home": "porto", "away": "nacional", "date": "2026-12-28", "score": [3, 1], "scorers": ["Samu", "Borja Sainz", "Bednarek"], "source": { "name": "zerozero", "url": "https://www.zerozero.pt/noticias/francesco-farioli-queremos-lutar-por-tudo-aquilo-que-pretendemos-alcancar/1296414" } }
+  ],
+  "fixtures": [
+    { "competition": "tacaliga", "round": "½", "date": "2027-01-05", "time": "20:15", "home": "porto", "away": "benfica", "venue": "Leiria", "tentative": true, "source": { "name": "FotMob", "url": "https://www.fotmob.com/teams/9773/fixtures/fc-porto" } },
+    { "competition": "ucl", "round": "", "date": "2027-01-19", "home": "porto", "away": "slavia", "tentative": true, "venueUnknown": true, "source": { "name": "ESPN", "url": "https://www.espn.com/soccer/team/fixtures/_/id/437/fc-porto" } },
+    { "competition": "ucl", "round": "", "date": "2027-01-27", "home": "porto", "away": "lask", "tentative": true, "venueUnknown": true, "source": { "name": "ESPN", "url": "https://www.espn.com/soccer/team/fixtures/_/id/437/fc-porto" } }
+  ],
+  "standing": {
+    "asOf": "2026-12-30",
+    "source": { "name": "Maisfutebol", "url": "https://maisfutebol.iol.pt/resultadoseclassificacoes/128/jornada/16/portugal/primeira-liga" },
+    "rows": [ { "team": "porto", "pts": 46 }, { "team": "benfica", "pts": 43 }, { "team": "sporting", "pts": 33 }, { "team": "santaclara", "pts": 29 }, { "team": "braga", "pts": 27 } ]
+  },
+  "squadSource": { "name": "superportistas.pt", "url": "https://superportistas.pt/modalidades/futebol/equipa-principal/plantel/" },
+  "squad": {
+    "GK": [[99, "Diogo Costa"], [14, "Cláudio Ramos"], [24, "João Costa"]],
+    "DF": [[4, "Jakub Kiwior"], [5, "Jan Bednarek"], [6, "Chris Smalling"], [12, "Zaidu"], [18, "Nehuén Pérez"], [20, "Alberto Costa"], [21, "Dominik Prpić"], [33, "Souza"], [52, "Martim Fernandes"], [74, "Francisco Moura"]],
+    "MF": [[8, "Victor Froholdt"], [10, "Gabri Veiga"], [13, "Pablo Rosario"], [15, "Vasco Sousa"], [16, "Hwang Inbeom"], [22, "Alan Varela"], [42, "Seko Fofana"]],
+    "FW": [[7, "William Gomes"], [9, "Samu"], [11, "Pepê"], [17, "Borja Sainz"], [19, "André Silva"], [29, "Santiago Giménez"], [37, "Gabriel Mec"], [57, "Duarte Cunha"], [77, "Oskar Pietuszewski"]]
+  },
+  "news": [
+    { "title": "FC Porto: CD da FPF confirma instauração de processo disciplinar a Farioli", "url": "https://www.abola.pt/noticias/fc-porto-cd-da-fpf-confirma-instauracao-de-processo-disciplinar-a-farioli-2026122816035745919", "source": "A Bola", "tier": 2, "publishedAt": "2026-12-28T16:03:00Z", "section": "first", "kind": "reliable", "topic": "coach", "lang": "pt" },
+    { "title": "FC Porto: domínio na Liga vale entrada a Farioli em galeria de notáveis", "url": "https://www.abola.pt/noticias/fc-porto-dominio-na-liga-vale-entrada-a-farioli-em-galeria-de-notaveis-2026122316171004567", "source": "A Bola", "tier": 2, "publishedAt": "2026-12-23T16:17:00Z", "section": "first", "kind": "report", "topic": "general", "lang": "pt" },
+    { "title": "Saiba o plano da SAD do FC Porto para o mercado de inverno", "url": "https://www.abola.pt/noticias/saiba-o-plano-da-sad-do-fc-porto-para-o-mercado-de-inverno-2026122216210121488", "source": "A Bola", "tier": 2, "publishedAt": "2026-12-22T16:21:00Z", "section": "first", "kind": "reliable", "topic": "transfer", "lang": "pt" },
+    { "title": "Porto Will Celebrate Christmas as Unbeaten Liga Portugal Leaders", "url": "https://www.beinsports.com/en-us/soccer/primeira-liga/articles/porto-will-celebrate-christmas-at-the-top-of-liga-portugal-2026-12-22", "source": "beIN Sports", "tier": 2, "publishedAt": "2026-12-22T12:00:00Z", "section": "first", "kind": "report", "topic": "match", "lang": "en" },
+    { "title": "Farioli quer manter maioria do plantel do FC Porto no mercado de janeiro", "url": "https://www.diarioviseu.pt/2026/12/20/farioli-quer-manter-maioria-do-plantel-do-fc-porto-no-mercado-de-janeiro/", "source": "Diário de Viseu", "tier": 2, "publishedAt": "2026-12-20T12:00:00Z", "section": "first", "kind": "report", "topic": "transfer", "lang": "pt" }
+  ]
+}

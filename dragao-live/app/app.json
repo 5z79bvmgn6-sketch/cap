@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Dragão Live", "slug": "dragao-live", "scheme": "dragaolive", "version": "1.0.0",
+    "orientation": "portrait", "icon": "./assets/icon.png", "userInterfaceStyle": "automatic", "backgroundColor": "#061231",
+    "ios": {
+      "supportsTablet": true, "bundleIdentifier": "app.dragaolive",
+      "infoPlist": { "ITSAppUsesNonExemptEncryption": false, "NSSupportsLiveActivities": true, "CFBundleAllowMixedLocalizations": true }
+    },
+    "android": {
+      "package": "app.dragaolive", "permissions": ["POST_NOTIFICATIONS", "VIBRATE"],
+      "adaptiveIcon": { "backgroundColor": "#0B47C2", "foregroundImage": "./assets/android-icon-foreground.png", "monochromeImage": "./assets/android-icon-monochrome.png" }
+    },
+    "web": { "favicon": "./assets/favicon.png", "output": "single", "bundler": "metro" },
+    "plugins": [
+      ["expo-router", { "root": "./src/app" }],
+      ["expo-splash-screen", { "backgroundColor": "#061231", "image": "./assets/splash-icon.png", "imageWidth": 180 }],
+      ["expo-notifications", { "icon": "./assets/notification-icon.png", "color": "#0B47C2", "defaultChannel": "goal.crowd", "sounds": ["./assets/sounds/crowd.wav", "./assets/sounds/dragon.wav", "./assets/sounds/drum.wav", "./assets/sounds/whistle.wav", "./assets/sounds/title.wav"] }],
+      "expo-localization", "expo-font", "expo-secure-store", "expo-audio", "expo-sharing", "expo-web-browser",
+      ["expo-widgets", { "bundleIdentifier": "app.dragaolive.widgets", "groupIdentifier": "group.app.dragaolive", "enablePushNotifications": true, "frequentUpdates": true,
+        "widgets": [{ "name": "NextMatch", "displayName": "Próximo jogo", "description": "O próximo jogo do FC Porto e a contagem decrescente.", "supportedFamilies": ["systemSmall", "systemMedium", "accessoryRectangular"] }] }],
+      ["react-native-android-widget", { "widgets": [{ "name": "NextMatch", "label": "Próximo jogo", "description": "O próximo jogo do FC Porto", "minWidth": "180dp", "minHeight": "80dp", "targetCellWidth": 3, "targetCellHeight": 2, "resizeMode": "horizontal|vertical", "updatePeriodMillis": 1800000 }] }]
+    ],
+    "experiments": { "typedRoutes": false }
+  }
+}

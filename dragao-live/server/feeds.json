@@ -1,0 +1,5 @@
+[
+  { "id": "record", "name": "Record", "url": "https://www.record.pt/rss", "tier": 2, "lang": "pt", "enabled": true, "filter": true },
+  { "id": "rtp", "name": "RTP Desporto", "url": "https://www.rtp.pt/noticias/rss/desporto", "tier": 2, "lang": "pt", "enabled": true, "filter": true },
+  { "id": "bbc", "name": "BBC Sport", "url": "https://feeds.bbci.co.uk/sport/football/rss.xml", "tier": 2, "lang": "en", "enabled": true, "filter": true }
+]
